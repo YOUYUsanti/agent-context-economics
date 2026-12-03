@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local private helpers & pre-publish checklists (NEVER push to GitHub)
+*.local.txt
+*.local.md
+*.local.ps1
+*.local.json

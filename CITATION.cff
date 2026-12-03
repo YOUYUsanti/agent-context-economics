@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Agent Context Economics: Empirical Telemetry, Side-Ask Break-Even Math, and 160K Proactive Capsule Specs"
+message: "If you use this telemetry dataset, break-even model, or specification in your work, please cite it as below."
+type: software
+authors:
+  - name: "YOUYUsanti"
+version: "0.1.0"
+date-released: "2026-12-03"
+license: MIT
+keywords:
+  - llm-agents
+  - context-management
+  - prefix-caching
+  - token-economics
+  - side-chat
+  - coding-agents
