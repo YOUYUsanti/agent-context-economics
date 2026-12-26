@@ -1,0 +1,101 @@
+{
+  "prompt": "请独立解下面的推箱子。只用本条文字在脑中规划，禁止调用任何工具、程序、搜索、外部资料或其他代理。\n# 是墙，- 是空地，. 是目标，$ 是箱子，* 是已在目标上的箱子，@ 是人，+ 是站在目标上的人。每步上下左右走一格；前面有箱子时，只有箱子前方一格空着且不是墙才能推。不能拉、不能同时推两个箱子。目标可以走过，箱子也可以推离目标。\n尽量让所有箱子同时在目标上，通关后立即停。优先通关，再尽量少推、少走。若不能确定通关，仍请交一条尽可能推进且合法的路线。\n只输出一行连续大写字母，U 上、D 下、L 左、R 右；走和推均逐格写，每步一个字母。不要空格、数字、代码框或解释。\n\n{grid}",
+  "maps": {
+    "P1": {
+      "grid": [
+        "#########",
+        "##--#--##",
+        "#.----$-#",
+        "#--$#--##",
+        "#@-$----#",
+        "#----..-#",
+        "#########"
+      ],
+      "p": 9,
+      "s": 25,
+      "reference": "RRUDRDRRUULDUUURDDDUULLLL",
+      "full": "RRUDRDRRUULDUUURDDDULULLL",
+      "lean": "RRUDRDRRUULDUUURDDDUULLLL"
+    },
+    "P2": {
+      "grid": [
+        "#########",
+        "#--#----#",
+        "##-$*$--#",
+        "#--#-#-.#",
+        "#-----@-#",
+        "#-#-#--.#",
+        "#########"
+      ],
+      "p": 12,
+      "s": 33,
+      "reference": "UUULLDRRURDDDLLLLLUURRRRURDLDDLLU",
+      "full": "UUULLDRRURDDDLLLLLUURRRRURDLDDLLU",
+      "lean": "UUULLDRRURDDDLLLLLUURRRRURDLDDLLU"
+    },
+    "T1": {
+      "grid": [
+        "#########",
+        "#-.-----#",
+        "#-#-$*$-#",
+        "#@#-#-#-#",
+        "#--.---##",
+        "#--##---#",
+        "#########"
+      ],
+      "p": 12,
+      "s": 38,
+      "reference": "UURRRRDLURRRDLLULLLLDDDRRRRUURULLLDDUR",
+      "full": "UURRRRDLURRRDLLULLLLDDDRRRRUURULLLDDUR",
+      "lean": "UURRRRDLRURRDLLULLLLDDDRRRRUURULLLDDUR"
+    },
+    "T2": {
+      "grid": [
+        "#########",
+        "#---.#--#",
+        "#$--.--$#",
+        "#--@--$-#",
+        "#.$--##.#",
+        "#-#-----#",
+        "#########"
+      ],
+      "p": 12,
+      "s": 31,
+      "reference": "LLDRRDRUUURRURDDLLULLULLDDRRDRU",
+      "full": "LLDRRDRUUURRURDDLLULLLULDDRRDRU",
+      "lean": "LLDRRDRUUURRURDDLLULLULLDDRRDRU"
+    },
+    "T3": {
+      "grid": [
+        "#########",
+        "#--#----#",
+        "#.---@#-#",
+        "#.-#--$-#",
+        "#-$-$#$-#",
+        "##.-.---#",
+        "#########"
+      ],
+      "p": 16,
+      "s": 45,
+      "reference": "LLLDDRDRUURUURRDDLDRDLLRUULULLLULDRDDRRURULLL",
+      "full": "LLLDDRDRUURULLLULDRRRRURRDDLLULLLDDRRURULLLRRDRRDRDLL",
+      "lean": "LLLDDRDRUURUURRDDLDRDLLRUULULLLULDURDDDRRURULLL"
+    },
+    "T4": {
+      "grid": [
+        "#########",
+        "#-#---###",
+        "#-$-$--##",
+        "#---$#$##",
+        "#-@---..#",
+        "#-.---.-#",
+        "#########"
+      ],
+      "p": 17,
+      "s": 43,
+      "reference": "URUURRDRDDUULLDUULDDDRRRLLDLUULLURRURDDLDRR",
+      "full": "URUURRDRDDUULLDUULDDDRRRLLDLULLUURDRRUULDDLDRRR",
+      "lean": "URUURRDRDDUULLDUULDDDRRRLDLLUULLURRURDDLDRR"
+    }
+  }
+}

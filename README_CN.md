@@ -1,5 +1,7 @@
 # Agent 上下文经济学 (Agent Context Economics, ACE)
 
+> **[18 对实测和 Codex 工具延迟加载实验](./experiments/tool-context/README.md)**　同模型纯文本对照省了 399,968 个 token。附 28 秒短片、六张原创推箱子图和本地复核脚本。这批数据与下文编程会话分开统计。
+
 **基于 430 场真实重度编程 Agent 会话（15.7 亿 Token 轨迹）的实证研究、双体制盈亏平衡模型与开箱即用开源规范。**
 
 [English README](./README.md) | [三层原位旁问规范](./specs/three_layer_side_ask_spec.md) | [写前脱脂 + 160K 胶囊规范](./specs/pre_diet_160k_capsule_spec.md) | [脱敏数据集说明](./data/README.md)

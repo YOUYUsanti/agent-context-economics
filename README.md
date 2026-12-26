@@ -1,5 +1,7 @@
 # Agent Context Economics (ACE)
 
+> **[18 paired tasks and a Codex disclosure experiment](./experiments/tool-context/README.md)** · 399,968 fewer tokens in a text-only comparison. Includes six original puzzles, a local verifier and a 28-second film. This dataset is separate from the programming telemetry below.
+
 **Empirical telemetry, break-even mathematics, and drop-in engineering specs for slashing LLM coding-agent token costs without breaking prefix caches.**
 
 [简体中文完整报告 (README_CN.md)](./README_CN.md) | [Three-Layer Side-Ask Spec](./specs/three_layer_side_ask_spec.md) | [Pre-Diet + 160K Capsule Spec](./specs/pre_diet_160k_capsule_spec.md) | [Anonymized Dataset](./data/README.md)

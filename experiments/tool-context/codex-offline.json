@@ -1,0 +1,57 @@
+{
+  "empty": {
+    "text": 5206,
+    "schema": 5044,
+    "total": 10250,
+    "descriptions": 0,
+    "names": 0,
+    "titles": 0,
+    "discover": true,
+    "shell": true,
+    "tools_count": 3
+  },
+  "all": {
+    "text": 5206,
+    "schema": 8816,
+    "total": 14022,
+    "descriptions": 24,
+    "names": 24,
+    "titles": 4,
+    "discover": true,
+    "shell": true,
+    "tools_count": 3
+  },
+  "group": {
+    "text": 5281,
+    "schema": 5044,
+    "total": 10325,
+    "descriptions": 0,
+    "names": 0,
+    "titles": 4,
+    "discover": true,
+    "shell": true,
+    "tools_count": 3
+  },
+  "mixed": {
+    "text": 5281,
+    "schema": 5738,
+    "total": 11019,
+    "descriptions": 4,
+    "names": 4,
+    "titles": 4,
+    "discover": true,
+    "shell": true,
+    "tools_count": 3
+  },
+  "again": {
+    "text": 5206,
+    "schema": 8816,
+    "total": 14022,
+    "descriptions": 24,
+    "names": 24,
+    "titles": 4,
+    "discover": true,
+    "shell": true,
+    "tools_count": 3
+  }
+}
