@@ -1,5 +1,7 @@
 # Agent Context Economics (ACE)
 
+> **[24 tools, 47.84% fewer tokens, 10/10 in both arms](./experiments/tool-disclosure/README.en.md)** · Five synthetic tasks, two rounds with reversed order. Includes [step-by-step evidence](./experiments/tool-disclosure/PROCESS.md), [20 sanitized runs](./experiments/tool-disclosure/runs.csv), offline replay and a [36-second film](https://github.com/YOUYUsanti/agent-context-economics/releases/tag/tool-disclosure-v2).
+
 > **[18 paired tasks and a Codex disclosure experiment](./experiments/tool-context/README.md)** · 399,968 fewer tokens in a text-only comparison. Includes six original puzzles, a local verifier and a 28-second film. This dataset is separate from the programming telemetry below.
 
 **Empirical telemetry, break-even mathematics, and drop-in engineering specs for slashing LLM coding-agent token costs without breaking prefix caches.**

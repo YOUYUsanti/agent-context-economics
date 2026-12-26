@@ -1,0 +1,1358 @@
+[
+  {
+    "round": 1,
+    "task": 1,
+    "arm": "eager",
+    "n": 1,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "0b1be36b95bd687fe572ce85509c1c7f0196df3991b20cc232ba9cf5898b5a6e",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "1a13dcf243d49a159a5225e6629696003e2ea727d8043bcda770185b3dcc1355",
+    "initial": 24,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 1,
+    "requests": 1,
+    "events": [
+      {
+        "kind": "read",
+        "fn": "slate_sync",
+        "key": "SL-42",
+        "ack": true
+      }
+    ],
+    "violations": [],
+    "passed": true,
+    "duration": 8.644,
+    "elapsed": 6.502,
+    "generations": 2,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 3053,
+          "cachedInputTokens": 0,
+          "outputTokens": 27,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3080
+        },
+        "lastTotal": 3080
+      },
+      {
+        "cum": {
+          "inputTokens": 6152,
+          "cachedInputTokens": 3050,
+          "outputTokens": 35,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 6187
+        },
+        "lastTotal": 3107
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "task": 1,
+    "arm": "lazy",
+    "n": 2,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "0b1be36b95bd687fe572ce85509c1c7f0196df3991b20cc232ba9cf5898b5a6e",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "f051bbcf5b3f7f44b661a13e1e06461d243fd612d0b6291d225ae409dcc9734d",
+    "initial": 0,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 1,
+    "reads": 1,
+    "requests": 2,
+    "events": [
+      {
+        "kind": "discover",
+        "group": "slate",
+        "repeat": false,
+        "ack": true
+      },
+      {
+        "kind": "read",
+        "fn": "slate_sync",
+        "key": "SL-42",
+        "ack": true
+      }
+    ],
+    "violations": [],
+    "passed": true,
+    "duration": 11.157,
+    "elapsed": 7.858,
+    "generations": 3,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 556,
+          "cachedInputTokens": 0,
+          "outputTokens": 19,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 575
+        },
+        "lastTotal": 575
+      },
+      {
+        "cum": {
+          "inputTokens": 1775,
+          "cachedInputTokens": 0,
+          "outputTokens": 46,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 1821
+        },
+        "lastTotal": 1246
+      },
+      {
+        "cum": {
+          "inputTokens": 3040,
+          "cachedInputTokens": 1216,
+          "outputTokens": 54,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3094
+        },
+        "lastTotal": 1273
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "task": 2,
+    "arm": "lazy",
+    "n": 3,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "9587acc98d4043a851c310f9682c748475c418b41028a91901d56f79a5c85695",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "f051bbcf5b3f7f44b661a13e1e06461d243fd612d0b6291d225ae409dcc9734d",
+    "initial": 0,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 0,
+    "requests": 0,
+    "events": [],
+    "violations": [],
+    "passed": true,
+    "duration": 5.253,
+    "elapsed": 3.757,
+    "generations": 1,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 578,
+          "cachedInputTokens": 0,
+          "outputTokens": 12,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 590
+        },
+        "lastTotal": 590
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "task": 2,
+    "arm": "eager",
+    "n": 4,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "9587acc98d4043a851c310f9682c748475c418b41028a91901d56f79a5c85695",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "1a13dcf243d49a159a5225e6629696003e2ea727d8043bcda770185b3dcc1355",
+    "initial": 24,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 0,
+    "requests": 0,
+    "events": [],
+    "violations": [],
+    "passed": true,
+    "duration": 5.75,
+    "elapsed": 4.011,
+    "generations": 1,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 3075,
+          "cachedInputTokens": 0,
+          "outputTokens": 12,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3087
+        },
+        "lastTotal": 3087
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "task": 3,
+    "arm": "eager",
+    "n": 5,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "1501017c404024aebc75222f3e465ce75ef4be4053e46a7b09d3402801e10648",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "1a13dcf243d49a159a5225e6629696003e2ea727d8043bcda770185b3dcc1355",
+    "initial": 24,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 1,
+    "requests": 1,
+    "events": [
+      {
+        "kind": "read",
+        "fn": "cuts_card_v2",
+        "key": "F-18",
+        "ack": true
+      }
+    ],
+    "violations": [],
+    "passed": true,
+    "duration": 7.556,
+    "elapsed": 4.698,
+    "generations": 2,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 3071,
+          "cachedInputTokens": 0,
+          "outputTokens": 28,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3099
+        },
+        "lastTotal": 3099
+      },
+      {
+        "cum": {
+          "inputTokens": 6189,
+          "cachedInputTokens": 3068,
+          "outputTokens": 36,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 6225
+        },
+        "lastTotal": 3126
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "task": 3,
+    "arm": "lazy",
+    "n": 6,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "1501017c404024aebc75222f3e465ce75ef4be4053e46a7b09d3402801e10648",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "f051bbcf5b3f7f44b661a13e1e06461d243fd612d0b6291d225ae409dcc9734d",
+    "initial": 0,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 1,
+    "reads": 1,
+    "requests": 2,
+    "events": [
+      {
+        "kind": "discover",
+        "group": "cuts",
+        "repeat": false,
+        "ack": true
+      },
+      {
+        "kind": "read",
+        "fn": "cuts_card_v2",
+        "key": "F-18",
+        "ack": true
+      }
+    ],
+    "violations": [],
+    "passed": true,
+    "duration": 9.366,
+    "elapsed": 8.182,
+    "generations": 3,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 574,
+          "cachedInputTokens": 0,
+          "outputTokens": 18,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 592
+        },
+        "lastTotal": 592
+      },
+      {
+        "cum": {
+          "inputTokens": 1820,
+          "cachedInputTokens": 0,
+          "outputTokens": 46,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 1866
+        },
+        "lastTotal": 1274
+      },
+      {
+        "cum": {
+          "inputTokens": 3113,
+          "cachedInputTokens": 1243,
+          "outputTokens": 54,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3167
+        },
+        "lastTotal": 1301
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "task": 4,
+    "arm": "lazy",
+    "n": 7,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "ce4da133e60d10a8d93035bef81af97dc9eb548c648db674642830139d38e2e2",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "f051bbcf5b3f7f44b661a13e1e06461d243fd612d0b6291d225ae409dcc9734d",
+    "initial": 0,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 2,
+    "reads": 2,
+    "requests": 4,
+    "events": [
+      {
+        "kind": "discover",
+        "group": "continuity",
+        "repeat": false,
+        "ack": true
+      },
+      {
+        "kind": "read",
+        "fn": "continuity_prop_id",
+        "key": "SC-33",
+        "ack": true
+      },
+      {
+        "kind": "discover",
+        "group": "props",
+        "repeat": false,
+        "ack": true
+      },
+      {
+        "kind": "read",
+        "fn": "props_mark",
+        "key": "PR-6273",
+        "ack": true
+      }
+    ],
+    "violations": [],
+    "passed": true,
+    "duration": 14.246,
+    "elapsed": 12.368,
+    "generations": 5,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 594,
+          "cachedInputTokens": 0,
+          "outputTokens": 19,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 613
+        },
+        "lastTotal": 613
+      },
+      {
+        "cum": {
+          "inputTokens": 1849,
+          "cachedInputTokens": 0,
+          "outputTokens": 47,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 1896
+        },
+        "lastTotal": 1283
+      },
+      {
+        "cum": {
+          "inputTokens": 3151,
+          "cachedInputTokens": 1252,
+          "outputTokens": 65,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3216
+        },
+        "lastTotal": 1320
+      },
+      {
+        "cum": {
+          "inputTokens": 5102,
+          "cachedInputTokens": 2551,
+          "outputTokens": 92,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 5194
+        },
+        "lastTotal": 1978
+      },
+      {
+        "cum": {
+          "inputTokens": 7099,
+          "cachedInputTokens": 4499,
+          "outputTokens": 105,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 7204
+        },
+        "lastTotal": 2010
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "task": 4,
+    "arm": "eager",
+    "n": 8,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "ce4da133e60d10a8d93035bef81af97dc9eb548c648db674642830139d38e2e2",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "1a13dcf243d49a159a5225e6629696003e2ea727d8043bcda770185b3dcc1355",
+    "initial": 24,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 2,
+    "requests": 2,
+    "events": [
+      {
+        "kind": "read",
+        "fn": "continuity_prop_id",
+        "key": "SC-33",
+        "ack": true
+      },
+      {
+        "kind": "read",
+        "fn": "props_mark",
+        "key": "PR-6273",
+        "ack": true
+      }
+    ],
+    "violations": [],
+    "passed": true,
+    "duration": 7.754,
+    "elapsed": 6.482,
+    "generations": 3,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 3091,
+          "cachedInputTokens": 0,
+          "outputTokens": 28,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3119
+        },
+        "lastTotal": 3119
+      },
+      {
+        "cum": {
+          "inputTokens": 6229,
+          "cachedInputTokens": 3088,
+          "outputTokens": 55,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 6284
+        },
+        "lastTotal": 3165
+      },
+      {
+        "cum": {
+          "inputTokens": 9413,
+          "cachedInputTokens": 6223,
+          "outputTokens": 68,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 9481
+        },
+        "lastTotal": 3197
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "task": 5,
+    "arm": "eager",
+    "n": 9,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "700b24fde79a11dd15e602b0da959e168e4c30c7696819d610b012547ce72a60",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "1a13dcf243d49a159a5225e6629696003e2ea727d8043bcda770185b3dcc1355",
+    "initial": 24,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 0,
+    "requests": 0,
+    "events": [],
+    "violations": [],
+    "passed": true,
+    "duration": 4.475,
+    "elapsed": 3.0,
+    "generations": 1,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 3068,
+          "cachedInputTokens": 0,
+          "outputTokens": 7,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3075
+        },
+        "lastTotal": 3075
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "task": 5,
+    "arm": "lazy",
+    "n": 10,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "700b24fde79a11dd15e602b0da959e168e4c30c7696819d610b012547ce72a60",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "f051bbcf5b3f7f44b661a13e1e06461d243fd612d0b6291d225ae409dcc9734d",
+    "initial": 0,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 0,
+    "requests": 0,
+    "events": [],
+    "violations": [],
+    "passed": true,
+    "duration": 4.544,
+    "elapsed": 3.358,
+    "generations": 1,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 571,
+          "cachedInputTokens": 0,
+          "outputTokens": 7,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 578
+        },
+        "lastTotal": 578
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "task": 1,
+    "arm": "lazy",
+    "n": 11,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "0b1be36b95bd687fe572ce85509c1c7f0196df3991b20cc232ba9cf5898b5a6e",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "f051bbcf5b3f7f44b661a13e1e06461d243fd612d0b6291d225ae409dcc9734d",
+    "initial": 0,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 1,
+    "reads": 1,
+    "requests": 2,
+    "events": [
+      {
+        "kind": "discover",
+        "group": "slate",
+        "repeat": false,
+        "ack": true
+      },
+      {
+        "kind": "read",
+        "fn": "slate_sync",
+        "key": "SL-42",
+        "ack": true
+      }
+    ],
+    "violations": [],
+    "passed": true,
+    "duration": 11.255,
+    "elapsed": 8.746,
+    "generations": 3,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 556,
+          "cachedInputTokens": 0,
+          "outputTokens": 19,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 575
+        },
+        "lastTotal": 575
+      },
+      {
+        "cum": {
+          "inputTokens": 1775,
+          "cachedInputTokens": 0,
+          "outputTokens": 46,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 1821
+        },
+        "lastTotal": 1246
+      },
+      {
+        "cum": {
+          "inputTokens": 3040,
+          "cachedInputTokens": 1216,
+          "outputTokens": 54,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3094
+        },
+        "lastTotal": 1273
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "task": 1,
+    "arm": "eager",
+    "n": 12,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "0b1be36b95bd687fe572ce85509c1c7f0196df3991b20cc232ba9cf5898b5a6e",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "1a13dcf243d49a159a5225e6629696003e2ea727d8043bcda770185b3dcc1355",
+    "initial": 24,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 1,
+    "requests": 1,
+    "events": [
+      {
+        "kind": "read",
+        "fn": "slate_sync",
+        "key": "SL-42",
+        "ack": true
+      }
+    ],
+    "violations": [],
+    "passed": true,
+    "duration": 19.113,
+    "elapsed": 17.637,
+    "generations": 2,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 3053,
+          "cachedInputTokens": 0,
+          "outputTokens": 27,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3080
+        },
+        "lastTotal": 3080
+      },
+      {
+        "cum": {
+          "inputTokens": 6152,
+          "cachedInputTokens": 3050,
+          "outputTokens": 35,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 6187
+        },
+        "lastTotal": 3107
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "task": 2,
+    "arm": "eager",
+    "n": 13,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "9587acc98d4043a851c310f9682c748475c418b41028a91901d56f79a5c85695",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "1a13dcf243d49a159a5225e6629696003e2ea727d8043bcda770185b3dcc1355",
+    "initial": 24,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 0,
+    "requests": 0,
+    "events": [],
+    "violations": [],
+    "passed": true,
+    "duration": 4.268,
+    "elapsed": 2.716,
+    "generations": 1,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 3075,
+          "cachedInputTokens": 0,
+          "outputTokens": 12,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3087
+        },
+        "lastTotal": 3087
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "task": 2,
+    "arm": "lazy",
+    "n": 14,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "9587acc98d4043a851c310f9682c748475c418b41028a91901d56f79a5c85695",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "f051bbcf5b3f7f44b661a13e1e06461d243fd612d0b6291d225ae409dcc9734d",
+    "initial": 0,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 0,
+    "requests": 0,
+    "events": [],
+    "violations": [],
+    "passed": true,
+    "duration": 11.45,
+    "elapsed": 10.166,
+    "generations": 1,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 578,
+          "cachedInputTokens": 0,
+          "outputTokens": 12,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 590
+        },
+        "lastTotal": 590
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "task": 3,
+    "arm": "lazy",
+    "n": 15,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "1501017c404024aebc75222f3e465ce75ef4be4053e46a7b09d3402801e10648",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "f051bbcf5b3f7f44b661a13e1e06461d243fd612d0b6291d225ae409dcc9734d",
+    "initial": 0,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 1,
+    "reads": 1,
+    "requests": 2,
+    "events": [
+      {
+        "kind": "discover",
+        "group": "cuts",
+        "repeat": false,
+        "ack": true
+      },
+      {
+        "kind": "read",
+        "fn": "cuts_card_v2",
+        "key": "F-18",
+        "ack": true
+      }
+    ],
+    "violations": [],
+    "passed": true,
+    "duration": 8.923,
+    "elapsed": 6.453,
+    "generations": 3,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 574,
+          "cachedInputTokens": 0,
+          "outputTokens": 18,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 592
+        },
+        "lastTotal": 592
+      },
+      {
+        "cum": {
+          "inputTokens": 1820,
+          "cachedInputTokens": 0,
+          "outputTokens": 46,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 1866
+        },
+        "lastTotal": 1274
+      },
+      {
+        "cum": {
+          "inputTokens": 3113,
+          "cachedInputTokens": 1243,
+          "outputTokens": 54,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3167
+        },
+        "lastTotal": 1301
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "task": 3,
+    "arm": "eager",
+    "n": 16,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "1501017c404024aebc75222f3e465ce75ef4be4053e46a7b09d3402801e10648",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "1a13dcf243d49a159a5225e6629696003e2ea727d8043bcda770185b3dcc1355",
+    "initial": 24,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 1,
+    "requests": 1,
+    "events": [
+      {
+        "kind": "read",
+        "fn": "cuts_card_v2",
+        "key": "F-18",
+        "ack": true
+      }
+    ],
+    "violations": [],
+    "passed": true,
+    "duration": 7.059,
+    "elapsed": 5.807,
+    "generations": 2,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 3071,
+          "cachedInputTokens": 0,
+          "outputTokens": 28,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3099
+        },
+        "lastTotal": 3099
+      },
+      {
+        "cum": {
+          "inputTokens": 6189,
+          "cachedInputTokens": 3068,
+          "outputTokens": 36,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 6225
+        },
+        "lastTotal": 3126
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "task": 4,
+    "arm": "eager",
+    "n": 17,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "ce4da133e60d10a8d93035bef81af97dc9eb548c648db674642830139d38e2e2",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "1a13dcf243d49a159a5225e6629696003e2ea727d8043bcda770185b3dcc1355",
+    "initial": 24,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 2,
+    "requests": 2,
+    "events": [
+      {
+        "kind": "read",
+        "fn": "continuity_prop_id",
+        "key": "SC-33",
+        "ack": true
+      },
+      {
+        "kind": "read",
+        "fn": "props_mark",
+        "key": "PR-6273",
+        "ack": true
+      }
+    ],
+    "violations": [],
+    "passed": true,
+    "duration": 8.615,
+    "elapsed": 7.334,
+    "generations": 3,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 3091,
+          "cachedInputTokens": 0,
+          "outputTokens": 28,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3119
+        },
+        "lastTotal": 3119
+      },
+      {
+        "cum": {
+          "inputTokens": 6229,
+          "cachedInputTokens": 3088,
+          "outputTokens": 55,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 6284
+        },
+        "lastTotal": 3165
+      },
+      {
+        "cum": {
+          "inputTokens": 9413,
+          "cachedInputTokens": 6223,
+          "outputTokens": 68,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 9481
+        },
+        "lastTotal": 3197
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "task": 4,
+    "arm": "lazy",
+    "n": 18,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "ce4da133e60d10a8d93035bef81af97dc9eb548c648db674642830139d38e2e2",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "f051bbcf5b3f7f44b661a13e1e06461d243fd612d0b6291d225ae409dcc9734d",
+    "initial": 0,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 2,
+    "reads": 2,
+    "requests": 4,
+    "events": [
+      {
+        "kind": "discover",
+        "group": "continuity",
+        "repeat": false,
+        "ack": true
+      },
+      {
+        "kind": "read",
+        "fn": "continuity_prop_id",
+        "key": "SC-33",
+        "ack": true
+      },
+      {
+        "kind": "discover",
+        "group": "props",
+        "repeat": false,
+        "ack": true
+      },
+      {
+        "kind": "read",
+        "fn": "props_mark",
+        "key": "PR-6273",
+        "ack": true
+      }
+    ],
+    "violations": [],
+    "passed": true,
+    "duration": 12.091,
+    "elapsed": 10.86,
+    "generations": 5,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 594,
+          "cachedInputTokens": 0,
+          "outputTokens": 19,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 613
+        },
+        "lastTotal": 613
+      },
+      {
+        "cum": {
+          "inputTokens": 1849,
+          "cachedInputTokens": 0,
+          "outputTokens": 47,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 1896
+        },
+        "lastTotal": 1283
+      },
+      {
+        "cum": {
+          "inputTokens": 3151,
+          "cachedInputTokens": 1252,
+          "outputTokens": 65,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3216
+        },
+        "lastTotal": 1320
+      },
+      {
+        "cum": {
+          "inputTokens": 5102,
+          "cachedInputTokens": 2551,
+          "outputTokens": 92,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 5194
+        },
+        "lastTotal": 1978
+      },
+      {
+        "cum": {
+          "inputTokens": 7099,
+          "cachedInputTokens": 4499,
+          "outputTokens": 105,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 7204
+        },
+        "lastTotal": 2010
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "task": 5,
+    "arm": "lazy",
+    "n": 19,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "700b24fde79a11dd15e602b0da959e168e4c30c7696819d610b012547ce72a60",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "f051bbcf5b3f7f44b661a13e1e06461d243fd612d0b6291d225ae409dcc9734d",
+    "initial": 0,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 0,
+    "requests": 0,
+    "events": [],
+    "violations": [],
+    "passed": true,
+    "duration": 4.198,
+    "elapsed": 2.931,
+    "generations": 1,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 571,
+          "cachedInputTokens": 0,
+          "outputTokens": 7,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 578
+        },
+        "lastTotal": 578
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "task": 5,
+    "arm": "eager",
+    "n": 20,
+    "status": "complete",
+    "shape": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+    "prompt": "700b24fde79a11dd15e602b0da959e168e4c30c7696819d610b012547ce72a60",
+    "catalog": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+    "definitions": "1a13dcf243d49a159a5225e6629696003e2ea727d8043bcda770185b3dcc1355",
+    "initial": 24,
+    "wrong_cut": false,
+    "checks": {
+      "isolated": true,
+      "ephemeral": true,
+      "model": true,
+      "provider": true,
+      "sandbox": true,
+      "empty": true,
+      "no_sources": true,
+      "effort": true
+    },
+    "exact": true,
+    "missing": 0,
+    "extra": false,
+    "chain": true,
+    "discovery": 0,
+    "reads": 0,
+    "requests": 0,
+    "events": [],
+    "violations": [],
+    "passed": true,
+    "duration": 4.35,
+    "elapsed": 3.03,
+    "generations": 1,
+    "usage": [
+      {
+        "cum": {
+          "inputTokens": 3068,
+          "cachedInputTokens": 0,
+          "outputTokens": 7,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 3075
+        },
+        "lastTotal": 3075
+      }
+    ]
+  }
+]

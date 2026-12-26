@@ -1,0 +1,121 @@
+{
+  "tools": "9a981545d361e6bc085fef6481dfd649668fa81cbe19cd613cf34476c0ba0d19",
+  "groups": "389338805d1007042c01d36281b53bcd8bcdc93701dbd9e609b2a3263383c131",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "base": "db60bb5eee116cffe164c098b3f25ca816bc16c56b687d8b907319277ae5c733",
+  "rule": "cdfe04c15d5fd0eaadc2a09b577b4103b52b99883357b5aa998f0db072cf9b6b",
+  "prompts": [
+    "0b1be36b95bd687fe572ce85509c1c7f0196df3991b20cc232ba9cf5898b5a6e",
+    "9587acc98d4043a851c310f9682c748475c418b41028a91901d56f79a5c85695",
+    "1501017c404024aebc75222f3e465ce75ef4be4053e46a7b09d3402801e10648",
+    "ce4da133e60d10a8d93035bef81af97dc9eb548c648db674642830139d38e2e2",
+    "700b24fde79a11dd15e602b0da959e168e4c30c7696819d610b012547ce72a60"
+  ],
+  "visible": {
+    "eager": "1a13dcf243d49a159a5225e6629696003e2ea727d8043bcda770185b3dcc1355",
+    "lazy": "f051bbcf5b3f7f44b661a13e1e06461d243fd612d0b6291d225ae409dcc9734d"
+  },
+  "schedule": [
+    {
+      "round": 1,
+      "task": 1,
+      "arm": "eager"
+    },
+    {
+      "round": 1,
+      "task": 1,
+      "arm": "lazy"
+    },
+    {
+      "round": 1,
+      "task": 2,
+      "arm": "lazy"
+    },
+    {
+      "round": 1,
+      "task": 2,
+      "arm": "eager"
+    },
+    {
+      "round": 1,
+      "task": 3,
+      "arm": "eager"
+    },
+    {
+      "round": 1,
+      "task": 3,
+      "arm": "lazy"
+    },
+    {
+      "round": 1,
+      "task": 4,
+      "arm": "lazy"
+    },
+    {
+      "round": 1,
+      "task": 4,
+      "arm": "eager"
+    },
+    {
+      "round": 1,
+      "task": 5,
+      "arm": "eager"
+    },
+    {
+      "round": 1,
+      "task": 5,
+      "arm": "lazy"
+    },
+    {
+      "round": 2,
+      "task": 1,
+      "arm": "lazy"
+    },
+    {
+      "round": 2,
+      "task": 1,
+      "arm": "eager"
+    },
+    {
+      "round": 2,
+      "task": 2,
+      "arm": "eager"
+    },
+    {
+      "round": 2,
+      "task": 2,
+      "arm": "lazy"
+    },
+    {
+      "round": 2,
+      "task": 3,
+      "arm": "lazy"
+    },
+    {
+      "round": 2,
+      "task": 3,
+      "arm": "eager"
+    },
+    {
+      "round": 2,
+      "task": 4,
+      "arm": "eager"
+    },
+    {
+      "round": 2,
+      "task": 4,
+      "arm": "lazy"
+    },
+    {
+      "round": 2,
+      "task": 5,
+      "arm": "lazy"
+    },
+    {
+      "round": 2,
+      "task": 5,
+      "arm": "eager"
+    }
+  ]
+}

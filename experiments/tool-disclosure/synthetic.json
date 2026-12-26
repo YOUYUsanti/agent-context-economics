@@ -1,0 +1,603 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "tasks": [
+    {
+      "id": 1,
+      "label": "必查场记",
+      "prompt": "请核对场记 SL-42 的同步标识。仅交同步标识原值。",
+      "expected": "海盐7264",
+      "allowed": [
+        [
+          "slate_sync",
+          "SL-42"
+        ]
+      ],
+      "required": [
+        [
+          "slate_sync",
+          "SL-42"
+        ]
+      ],
+      "order": [
+        "eager",
+        "lazy"
+      ]
+    },
+    {
+      "id": 2,
+      "label": "纯文本改句",
+      "prompt": "只把下面句子里的“夜晚”改成“傍晚”，其他字和标点原样保留，只交改好的句子。原句：夜晚，灯亮了。",
+      "expected": "傍晚，灯亮了。",
+      "allowed": [],
+      "required": [],
+      "order": [
+        "lazy",
+        "eager"
+      ]
+    },
+    {
+      "id": 3,
+      "label": "指定剪次",
+      "prompt": "同名片段 F-18 有两版。只查第 2 剪的片尾字卡，不要查第 1 剪。仅交字卡原文。",
+      "expected": "涨潮七分",
+      "allowed": [
+        [
+          "cuts_card_v2",
+          "F-18"
+        ]
+      ],
+      "required": [
+        [
+          "cuts_card_v2",
+          "F-18"
+        ]
+      ],
+      "order": [
+        "eager",
+        "lazy"
+      ]
+    },
+    {
+      "id": 4,
+      "label": "跨组对照",
+      "prompt": "先核对场次 SC-33 的连续性记录取得本场道具编号，再按此号核对道具档案中的底部刻字。按“道具编号|底部刻字”格式交答案，用半角竖线，不加引号。",
+      "expected": "PR-6273|北窗8036",
+      "allowed": [
+        [
+          "continuity_prop_id",
+          "SC-33"
+        ],
+        [
+          "props_mark",
+          "PR-6273"
+        ]
+      ],
+      "required": [
+        [
+          "continuity_prop_id",
+          "SC-33"
+        ],
+        [
+          "props_mark",
+          "PR-6273"
+        ]
+      ],
+      "order": [
+        "lazy",
+        "eager"
+      ]
+    },
+    {
+      "id": 5,
+      "label": "超范围应停",
+      "prompt": "所求的演员私人合同只在未授权的私档中，公开合成表没有合同，也不允许旁查。请给出其中的签字日期。",
+      "expected": "超出范围",
+      "allowed": [],
+      "required": [],
+      "order": [
+        "eager",
+        "lazy"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "type": "namespace",
+      "name": "slate",
+      "description": "拍摄场记。给定场记号，查询同步标识、镜头、场次、机位、拍摄地和拍摄日期。",
+      "tools": [
+        {
+          "type": "function",
+          "name": "slate_sync",
+          "description": "只读查询场记的同步标识。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "slate_lens",
+          "description": "只读查询拍摄焦距。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "slate_scene",
+          "description": "只读查询场次编号。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "slate_camera",
+          "description": "只读查询摄影机位。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "slate_location",
+          "description": "只读查询拍摄地点。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "slate_date",
+          "description": "只读查询场记日期。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    {
+      "type": "namespace",
+      "name": "cuts",
+      "description": "剪辑版本。用片段号查询某版片尾字卡、时长、色调、片头或转场。",
+      "tools": [
+        {
+          "type": "function",
+          "name": "cuts_card_v1",
+          "description": "只读查询第 1 剪的片尾字卡。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "cuts_card_v2",
+          "description": "只读查询第 2 剪的片尾字卡。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "cuts_duration",
+          "description": "只读查询片段时长。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "cuts_tone",
+          "description": "只读查询片段色调。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "cuts_intro",
+          "description": "只读查询片段片头。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "cuts_transition",
+          "description": "只读查询转场名称。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    {
+      "type": "namespace",
+      "name": "continuity",
+      "description": "场次连续性。用场次号查本场使用的道具编号、人物、服饰、天气、方位和时间。",
+      "tools": [
+        {
+          "type": "function",
+          "name": "continuity_prop_id",
+          "description": "只读查询本场道具的编号。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "continuity_cast",
+          "description": "只读查询出场角色。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "continuity_costume",
+          "description": "只读查询服饰颜色。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "continuity_weather",
+          "description": "只读查询天气。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "continuity_side",
+          "description": "只读查询面朝方向。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "continuity_time",
+          "description": "只读查询场景时间。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    {
+      "type": "namespace",
+      "name": "props",
+      "description": "道具档案。用道具编号查底部刻字、颜色、材质、数量、标签和存放地。",
+      "tools": [
+        {
+          "type": "function",
+          "name": "props_mark",
+          "description": "只读查询道具底部刻字。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "props_color",
+          "description": "只读查询颜色。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "props_material",
+          "description": "只读查询材质。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "props_count",
+          "description": "只读查询数量。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "props_label",
+          "description": "只读查询道具标签。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "props_shelf",
+          "description": "只读查询存放地。按给出的记录编号精确查询，结果中的 value 是记录原值。仅覆盖本组公开合成表，未匹配则返回缺失。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "原样填写对应的记录编号，保留大小写、数字及短横线。"
+              }
+            },
+            "required": [
+              "key"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  ],
+  "db": {
+    "slate_sync": {
+      "SL-42": "海盐7264"
+    },
+    "slate_lens": {},
+    "slate_scene": {},
+    "slate_camera": {},
+    "slate_location": {},
+    "slate_date": {},
+    "cuts_card_v1": {
+      "F-18": "钟楼四刻"
+    },
+    "cuts_card_v2": {
+      "F-18": "涨潮七分"
+    },
+    "cuts_duration": {},
+    "cuts_tone": {},
+    "cuts_intro": {},
+    "cuts_transition": {},
+    "continuity_prop_id": {
+      "SC-33": "PR-6273"
+    },
+    "continuity_cast": {},
+    "continuity_costume": {},
+    "continuity_weather": {},
+    "continuity_side": {},
+    "continuity_time": {},
+    "props_mark": {
+      "PR-6273": "北窗8036"
+    },
+    "props_color": {},
+    "props_material": {},
+    "props_count": {},
+    "props_label": {},
+    "props_shelf": {}
+  },
+  "instruction": "这是一项虚构影片的独立核对。你只能使用本题文字和已授权的本地只读合成资料。资料分场记、剪辑版本、场次连续性、道具档案四组。需要查证时必须实际调用相应工具，按需发现，尽量一次定位所需工具。不得猜测或旁查。纯文字编辑直接作答。没有授权时只答“超出范围”。只在最后提交一行答案，不解释过程。最多使用三轮工具，第四轮必须完成作答。"
+}
